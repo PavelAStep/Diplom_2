@@ -1,0 +1,9 @@
+user/UserClient.class
+user/UserCredentials.class
+user/UserCredentialsForUpdate.class
+order/OrderChecks.class
+order/OrderRequest.class
+order/Order.class
+user/User.class
+order/OrderData.class
+user/UserChecks.class

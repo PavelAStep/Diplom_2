@@ -1,0 +1,5 @@
+order/OrderTest.class
+user/UserTest.class
+order/GetOrderTest.class
+user/UpdatingUserDataTest.class
+user/LoginUserTest.class
